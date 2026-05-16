@@ -1,5 +1,7 @@
 # Warren Buffett Intelligence Hub
 
+https://github.com/user-attachments/assets/9a10b021-d8cf-49ec-87a6-6a434a6b79da
+
 RAG chatbot and stock analysis platform that answers questions about Warren Buffett using shareholder letters and curated Q&A datasets. Ask about Buffett's philosophy, or ask what he'd think of any stock -- it fetches live financial data, runs backtests, and applies Buffett's principles.
 
 ## Setup
